@@ -1,0 +1,8 @@
+*.csv
+*.xlsx
+*.cbm
+*.keras
+__pycache__/
+.venv/
+.DS_Store
+benchmark_output/all_metrics.csv
